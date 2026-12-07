@@ -121,4 +121,4 @@ If you encounter any issues or have suggestions, please open an issue in the Git
 
 ---
 
-🖋️ Crafted with passion by **Jay (Weike) Yu**
+🖋️ Crafted with passion by **[Jay (Weike) Yu](https://jayyu.me/)**
